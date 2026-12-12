@@ -1,5 +1,7 @@
 # SOPAL: Regional segmentation of Trenggalek Regency
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25111657.svg)](https://doi.org/10.5281/zenodo.25111657)
+
 Python notebook and input data for the article
 "Febriana et al. (2026), [article title]", which segments the 14 sub-districts
 of Trenggalek Regency, Indonesia, using principal component analysis (PCA) and
@@ -52,7 +54,7 @@ Citizen report data are not included because they are not public.
 
 ## Citation
 
-Febriana, F. N., et al. (2026). [Article title]. [Journal]. [DOI]. Code archive: [Zenodo DOI].
+Febriana, F. N., et al. (2026). [Article title]. [Journal]. [DOI]. Code archive: https://doi.org/10.5281/zenodo.25111657.
 
 ## License
 
